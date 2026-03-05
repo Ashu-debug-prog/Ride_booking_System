@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DriverService", "DriverService\DriverService.csproj", "{AD0AEB1E-A6C2-4C80-B953-E90A750138F7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RideService", "RideService\RideService.csproj", "{C2C5213F-2745-426A-B727-D201085F7083}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentService", "PaymentService\PaymentService.csproj", "{01A7B5CB-4F04-4208-8E46-845FD5BAF16F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RideBookingSystem.Contracts", "RideBookingSystem.Contracts\RideBookingSystem.Contracts.csproj", "{111740AD-B54A-422C-97A0-DFAFC1B14E1C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RideService.Tests", "RideService.Tests\RideService.Tests.csproj", "{1B3D3953-3071-47ED-98CB-89282FF54F3C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DriverService.Test", "DriverService.Test\DriverService.Test.csproj", "{60C9DD03-831E-4A5E-BB1F-5A8F4CD1899E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AD0AEB1E-A6C2-4C80-B953-E90A750138F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD0AEB1E-A6C2-4C80-B953-E90A750138F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD0AEB1E-A6C2-4C80-B953-E90A750138F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD0AEB1E-A6C2-4C80-B953-E90A750138F7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C2C5213F-2745-426A-B727-D201085F7083}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2C5213F-2745-426A-B727-D201085F7083}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2C5213F-2745-426A-B727-D201085F7083}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2C5213F-2745-426A-B727-D201085F7083}.Release|Any CPU.Build.0 = Release|Any CPU
+		{01A7B5CB-4F04-4208-8E46-845FD5BAF16F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01A7B5CB-4F04-4208-8E46-845FD5BAF16F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01A7B5CB-4F04-4208-8E46-845FD5BAF16F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01A7B5CB-4F04-4208-8E46-845FD5BAF16F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{111740AD-B54A-422C-97A0-DFAFC1B14E1C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{111740AD-B54A-422C-97A0-DFAFC1B14E1C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{111740AD-B54A-422C-97A0-DFAFC1B14E1C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{111740AD-B54A-422C-97A0-DFAFC1B14E1C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B3D3953-3071-47ED-98CB-89282FF54F3C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B3D3953-3071-47ED-98CB-89282FF54F3C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B3D3953-3071-47ED-98CB-89282FF54F3C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B3D3953-3071-47ED-98CB-89282FF54F3C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{60C9DD03-831E-4A5E-BB1F-5A8F4CD1899E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60C9DD03-831E-4A5E-BB1F-5A8F4CD1899E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60C9DD03-831E-4A5E-BB1F-5A8F4CD1899E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60C9DD03-831E-4A5E-BB1F-5A8F4CD1899E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4B991F5B-D801-4892-8691-077A8F2500BA}
+	EndGlobalSection
+EndGlobal
